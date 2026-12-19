@@ -18,6 +18,7 @@
 	cm = commit
 	s = status
 	st = status
+	stp = status --porcelain
 	rd = reset --hard
 	rs = reset --soft
 	ra = reset --mixed
