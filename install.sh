@@ -28,6 +28,10 @@ ln -f ${ROOT_DIR}/.config/zathura/zathurarc ${HOME}/.config/zathura/zathurarc
 mkdir -p ${HOME}/.config/ghostty/ 
 ln -f ${ROOT_DIR}/.config/ghostty/config ${HOME}/.config/ghostty/config
 
+mkdir -p ${HOME}/.config/kitty 
+ln -f ${ROOT_DIR}/.config/kitty/kitty.conf ${HOME}/.config/kitty/kitty.conf
+ln -f ${ROOT_DIR}/.config/kitty/center.session ${HOME}/.config/kitty/center.session
+
 mkdir -p ${HOME}/bin
 ln -f ${ROOT_DIR}/mountSamba.sh ${HOME}/bin/mountSamba.sh
 ln -f ${ROOT_DIR}/lfsChangeRoot.sh ${HOME}/bin/lfsChangeRoot.sh
